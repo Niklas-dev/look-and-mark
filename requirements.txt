@@ -1,0 +1,6 @@
+# Install torch FIRST with CUDA wheels:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+ultralytics>=8.3
+anthropic>=0.40
+opencv-python>=4.9
+numpy
